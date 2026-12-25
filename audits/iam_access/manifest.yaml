@@ -1,0 +1,16 @@
+audit_type: iam_access
+display_name: "User Access Reviews (AWS IAM / SOX)"
+framework: "SOX ITGC / SOC 2 CC6.1-CC6.3"
+controls:
+  - id: IAM-01-TERM
+    title: "Timely Revocation of Terminated User Access"
+    description: "Active AWS IAM credentials or console access must not exist for terminated HR personnel."
+  - id: IAM-02-PRIV
+    title: "Privileged Access Authorization & Job-Role Alignment"
+    description: "Privileged AWS IAM policies require an approved JSM ticket and justification matching job duties."
+privileged_entitlement_keywords:
+  - AdministratorAccess
+  - PowerUserAccess
+  - IAMFullAccess
+  - Admin
+  - Root
